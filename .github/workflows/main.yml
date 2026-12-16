@@ -9,5 +9,6 @@ jobs:
   example-job:
     runs-on: ubuntu-latest
     steps:
-      -name: "Print Hello In GitHub"
-        run: echo "Hello from GitHub"
+      - name: Hello From GitHub
+        run: echo "Hello from Github"
+     
